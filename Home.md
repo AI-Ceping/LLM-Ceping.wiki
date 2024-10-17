@@ -3,6 +3,8 @@
 
 欢迎访问 [LLM-Ceping] 的官方Wiki页面！我们致力于为用户提供全面的支持，以便更好地理解和使用我们的项目。
 
+[🔗 点击飞书知识库阅读最新文档](https://tapy80meo6.feishu.cn/wiki/OY2FwN1hTiJXJ5kxbuucPIMLn2c)
+
 ## 关于我们 🌟
 
 [LLM-Ceping](ai-ceping.com) 是一个大型语言模型（Large Language Model，简称LLM）的评测平台。我们的目标是通过收集和设计高质量的评测数据，对大模型进行综合的评估，以推动LLM技术的发展和应用。这个平台鼓励用户利用自身在不同领域的知识，提交评测数据或数据集，以实现对LLM能力的客观评估。通过这样的活动，不仅可以促进LLM技术的完善，还为用户提供了现金奖励和积分激励，以表彰他们对LLM评测工作的贡献。
@@ -50,8 +52,8 @@ GitHub 知识库链接（欢迎⭐Star~）：https://github.com/AI-Ceping/LLM-Ce
 
 如果你有任何问题或建议，请通过以下方式联系我们：
 - **电子邮件**: [联系邮箱](aiceping2023@163.com)
-- **讨论区**: [讨论区链接](https://tapy80meo6.feishu.cn/wiki/OY2FwN1hTiJXJ5kxbuucPIMLn2c)
-—更多资讯
+- **讨论区**: [讨论区链接](https://tapy80meo6.feishu.cn/wiki/OY2FwN1hTiJXJ5kxbuucPIMLn2c)<br>
+—更多资讯<br>
 ![image](https://github.com/user-attachments/assets/60e604c2-ba24-446a-adbc-ed9c0aed0274)
 
 感谢你的访问和支持！🙏* 
