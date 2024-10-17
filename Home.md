@@ -49,8 +49,7 @@ GitHub 知识库链接（欢迎⭐Star~）：https://github.com/AI-Ceping/LLM-Ce
 ## 联系我们📬
 
 如果你有任何问题或建议，请通过以下方式联系我们：
-- **电子邮件**: [联系邮箱]
-- **讨论区**: [讨论区链接]
-- **社交媒体**: [社交媒体链接]
+- **电子邮件**: [联系邮箱]（aiceping2023@163.com）
+- **讨论区**: [讨论区链接](https://tapy80meo6.feishu.cn/wiki/OY2FwN1hTiJXJ5kxbuucPIMLn2c)
 
 感谢你的访问和支持！🙏* 
